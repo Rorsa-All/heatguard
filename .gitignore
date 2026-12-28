@@ -1,0 +1,8 @@
+.pio/
+.vscode/*
+!.vscode/extensions.json
+# Wi-Fi and MQTT passwords must never reach GitLab
+secrets.h
+.env
+# Personal measurement data stays local
+data/
