@@ -14,18 +14,6 @@ topic "Create your own Medical Internet of Things (MIoT) device".
 - Stores the data in MongoDB Atlas.
 - Keeps up to 5 minutes of data while the network is down and sends it later.
 
-## Architecture
-
-```mermaid
-flowchart LR
-  S[MAX30102 and DHT11] --> B[WeMos D1 mini]
-  B --> L[Warning LED]
-  B -- encrypted MQTT over Wi-Fi --> H[HiveMQ public broker]
-  H --> N[Node-RED on a laptop]
-  N --> M[(MongoDB Atlas)]
-  N -- encrypted confirmation --> H
-  H --> B
-```
 
 | Layer | Where | Work done there |
 |---|---|---|
